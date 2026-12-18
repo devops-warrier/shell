@@ -1,6 +1,6 @@
 #!/bin/bash
 
-STSRT_TIME= $(date +%s)
+START_TIME= $(date +%s)
 
 sleep 10
 
