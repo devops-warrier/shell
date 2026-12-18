@@ -17,4 +17,4 @@ B=20
 
 C=$((A+B))
 
-echo " the vale for $A and $B = $C"
+echo " the vale for $A + $B = $C"
