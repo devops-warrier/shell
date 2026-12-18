@@ -1,7 +1,10 @@
 #!/bin/bash
 
 STSRT_TIME= $(date +%s)
-END_TIME= $(data +%s)
+
+sleep 10
+
+END_TIME= $(date +%s)
 
 TOTA_TIME = START_TIME + END_TIME 
 
