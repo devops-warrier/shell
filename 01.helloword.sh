@@ -9,4 +9,4 @@ echo " please enter the username: "
 read USERNAME
 
 echo "enter the secret: "
-read PASSWD
+read -s PASSWD
