@@ -2,10 +2,11 @@
 
 START_TIME=$(date +%s)
 
+GREEN='\033[0;32m'
 sleep 10
 
 END_TIME=$(date +%s)
 
 TOTAL_TIME=$(($END_TIME-$START_TIME)) 
 
-echo " the task is performed on $TOTAL_TIME time "
+echo " ${GREEN}the task is performed on $TOTAL_TIME time "
