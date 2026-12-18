@@ -1,6 +1,6 @@
 #!/bin/bash
-Mahesh=$1
-
+val=$1
+val1='mahesh'
 echo " this is Lokesh"
-
-echo " $Mahesh "
+echo " here is $val "
+echo " here is $val1 "
