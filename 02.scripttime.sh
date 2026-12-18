@@ -6,6 +6,6 @@ sleep 10
 
 END_TIME= $(date +%s)
 
-TOTA_TIME = $(($START_TIME-$END_TIME)) 
+TOTA_TIME=$(($TOTAL_TIME- $START_TIME)) 
 
 echo " the task is performed on $TOTAL_TIME time "
