@@ -1,5 +1,5 @@
 #!/bin/bash
-$1=Mahesh
+Mahesh = $1
 
 echo " this is Lokesh"
 
