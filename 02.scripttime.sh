@@ -9,4 +9,4 @@ END_TIME=$(date +%s)
 
 TOTAL_TIME=$(($END_TIME-$START_TIME)) 
 
-echo " ${GREEN}the task is performed on $TOTAL_TIME time "
+echo " ${GREEN}the task is performed on $TOTAL_TIME Seconds "
