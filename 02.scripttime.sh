@@ -3,7 +3,7 @@
 START_TIME=$(date +%s)
 
 GREEN='\033[0;32m'
-sleep 10
+sleep 5
 
 END_TIME=$(date +%s)
 
