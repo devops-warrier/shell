@@ -6,7 +6,9 @@ echo " here is $val "
 echo " here is $val1 "
 
 echo " please enter the username: "
-read USERNAME
+read USERNAME   # ask it in the cmd 
 
-echo "enter the secret: "
-read -s PASSWD
+echo "enter the secret: " 
+read -s PASSWD # read the password and hide the password using -s
+
+#passing the variables in cmd , variables , ref 
