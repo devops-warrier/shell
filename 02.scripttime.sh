@@ -12,9 +12,11 @@ TOTAL_TIME=$(($END_TIME-$START_TIME))
 echo " ${GREEN}the task is performed on $TOTAL_TIME Seconds "
 
 
-A=10
-B=20
+A=$1
+B=$2
 
 C=$((A+B))
 
 echo " the vale for $A + $B = $C"
+
+
