@@ -15,9 +15,8 @@ echo " ${GREEN}the task is performed on $TOTAL_TIME Seconds "
 A=$1 # passing the vales in the CMD 
 B=$2
 
-A=$10
 
-C=$((A+B))
+C=$((A+B))  #performing. the archimethic operation 
 
 echo " the vale for $A + $B = $C"
 
