@@ -35,5 +35,5 @@ if [ $? -eq 0 ]; then
 else
     echo "Installing NGINX"
     dnf install nginx -y
-    VALIDATE nginx $?
+    VALIDATE NGINX $?
 fi
