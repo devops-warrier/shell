@@ -4,7 +4,7 @@ USERID=$(id -u)
 USER=$USER
 
 if [ $USERID -eq 0 ]; then
-    echo "user is : $USER "
+    echo "user is running as : $USER user"
 else
     echo "please run as a root user $USER"
     exit 1
