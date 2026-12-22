@@ -21,13 +21,19 @@ VALIDATE() {
  
 
 dnf list installed mysql # checking whether package is exists or not 
-
 if [ $? -eq 0 ]; then
     echo "MYSQL is already installed and im skipping to install"
 else
     echo "Installing MYSQL"
-
     dnf install mysql -y
     VALIDATE MYSQL $?
-  
+fi
+
+dnf list installed nginx
+if [ $? -eq 0 ]; then
+    echo " NGINX is installed already"
+else
+    echo "Installing NGINX"
+    dnf install nginx -y
+    VALIDATE nginx $?
 fi
