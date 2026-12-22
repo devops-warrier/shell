@@ -12,7 +12,7 @@ fi
 
 echo "Installing MYSQL"
 
-dnf install mysqll -y
+dnf install mysql -y
 
 if [ $? -eq 0 ]; then 
     echo "Installation.....MYSQL is Success"
