@@ -9,3 +9,7 @@ else
     echo "please run as a root user $USER"
     exit 1
 fi
+
+echo "Installing MYSQL"
+
+dnf install mysql -y
