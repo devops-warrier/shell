@@ -1,10 +1,11 @@
 #!/bin/bash
 
 USERID=$(id -u)
+USER=$USER
 
-if [ $USERID -eq 0 ]; then
-    echo "user is : $USERID "
-    echo "user is running as root user $USERID"
+if [ $USERID -ne 0 ]; then
+    echo "user is : $USER "
+elif
+    echo "please run as a root user $USER"
     exit 1
-
 fi
