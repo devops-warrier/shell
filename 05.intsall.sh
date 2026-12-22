@@ -10,7 +10,17 @@ else
     exit 1
 fi
 
-dnf list installed mysql
+VALIDATE() {
+ if [ $2 -eq 0 ]; then 
+        echo "Installation.....$1 is Success"    
+    else
+        echo "Installion..... $1 is unsuccessfull"
+        exit 1
+    fi
+}
+ 
+
+dnf list installed mysql # checking whether package is exists or not 
 
 if [ $? -eq 0 ]; then
     echo "MYSQL is already installed and im skipping to install"
@@ -18,11 +28,6 @@ else
     echo "Installing MYSQL"
 
     dnf install mysql -y
-
-    if [ $? -eq 0 ]; then 
-        echo "Installation.....MYSQL is Success"    
-    else
-        echo "Installion..... MYSQL is unsuccessfull"
-        exit 1
-    fi
+    VALIDATE MYSQL $?
+  
 fi
