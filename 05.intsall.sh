@@ -10,13 +10,19 @@ else
     exit 1
 fi
 
-echo "Installing MYSQL"
+dnf list installed mysql
 
-dnf install mysql -y
-
-if [ $? -eq 0 ]; then 
-    echo "Installation.....MYSQL is Success"
+if [ $? -ne 0 ]; then
+    echo "MYSQL is already installed and im skipping to install"
 else
-    echo "Installion..... MYSQL is unsuccessfull"
-    exit 1
+    echo "Installing MYSQL"
+
+    dnf install mysql -y
+
+    if [ $? -eq 0 ]; then 
+        echo "Installation.....MYSQL is Success"    
+    else
+        echo "Installion..... MYSQL is unsuccessfull"
+        exit 1
+    fi
 fi
