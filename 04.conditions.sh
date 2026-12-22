@@ -1,6 +1,6 @@
 #!/bin/bash
 
-NUM= $1
+NUM=$1
 
 if [ $NUM -ge 20 ]; then
 
