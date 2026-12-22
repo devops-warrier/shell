@@ -7,4 +7,5 @@ if [ $USERID -eq 0 ]; then
     echo "user is : $USER "
 else
     echo "please run as a root user $USER"
+    exit 1
 fi
