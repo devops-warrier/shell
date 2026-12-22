@@ -12,11 +12,11 @@ fi
 
 echo "Installing MYSQL"
 
-dnf install mysql -y
+dnf install mysqll -y
 
 if [ $? -eq 0 ]; then 
-    echo "Instakktion is Success"
+    echo "Installation.....MYSQL is Success"
 else
-    echo "Installion is unsuccessfull"
+    echo "Installion..... MYSQL is unsuccessfull"
     exit 1
 fi
