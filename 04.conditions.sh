@@ -2,6 +2,13 @@
 
 NUM=$1
 
+# -gt greater than 
+# -lt less than 
+# -le less than or equal 
+# -eq equal
+# -ne not equal 
+# -ge greater than equal 
+
 if [ $NUM -gt 20 ]; then
     echo "the given number is $NUM and grater 20" 
 elif [ $NUM -eq 20 ]; then
